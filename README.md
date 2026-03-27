@@ -1,51 +1,51 @@
-# markdown-outline-preview README
+# Markdown Outline Preview
 
-This is the README for your extension "markdown-outline-preview". After writing up a brief description, we recommend including the following sections.
+A VS Code extension that provides a markdown preview with an interactive outline sidebar for easy navigation.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+- **Live Markdown Preview**: View your markdown files rendered in real-time as you edit
+- **Interactive Outline Sidebar**: Navigate through your document structure with a clickable table of contents
+- **Automatic Synchronization**: The outline updates automatically as you edit your markdown file
+- **Easy Navigation**: Click on any heading in the outline to jump to that section in the preview
+- **Developer-Friendly**: Quick access from the editor toolbar when working with markdown files
 
-For example if there is an image subfolder under your extension project workspace:
+## Usage
 
-\!\[feature X\]\(images/feature-x.png\)
+1. Open any Markdown (`.md`) file in VS Code
+2. Click the "Open Markdown Preview with Outline" button in the editor toolbar (top-right)
+3. The preview will open in a side panel, and the outline will appear in the Activity Bar
+4. Click on any item in the outline to navigate to that section in the preview
+5. The outline refreshes automatically as you edit the document
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+## Commands
+
+This extension contributes the following commands:
+
+- `Markdown Outline Preview: Open Markdown Preview with Outline` - Opens the preview panel and outline for the current markdown file
+- `Markdown Outline Preview: Refresh Outline` - Manually refresh the outline view
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- VS Code version 1.109.0 or higher
 
-## Extension Settings
+## Extension Activation
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+The extension activates automatically when you open a markdown file.
 
 ## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+None at this time. Please report issues on the project repository.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
+### 0.0.1
 
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+Initial release:
+- Markdown preview with outline sidebar
+- Interactive navigation between outline and preview
+- Auto-update on document changes
+- Clean, VS Code-themed preview styling
 
 ---
 

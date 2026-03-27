@@ -1,23 +1,64 @@
 {
   "name": "markdown-outline-preview",
-  "displayName": "markdown-outline-preview",
-  "description": "",
+  "displayName": "Markdown Outline Preview",
+  "description": "Preview markdown files with an interactive outline sidebar for easy navigation",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.109.0"
   },
   "categories": [
-    "Other"
+    "Programming Languages"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "markdown-outline-preview.helloWorld",
-        "title": "Hello World"
+        "command": "markdown-outline-preview.openPreview",
+        "title": "Open Markdown Preview with Outline",
+        "icon": "$(open-preview)"
+      },
+      {
+        "command": "markdown-outline-preview.refreshOutline",
+        "title": "Refresh Outline",
+        "icon": "$(refresh)"
       }
-    ]
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "when": "editorLangId == markdown",
+          "command": "markdown-outline-preview.openPreview",
+          "group": "navigation"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "markdown-outline-preview.refreshOutline",
+          "when": "view == markdownOutlineView",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "markdown-outline-container",
+          "title": "Markdown Outline",
+          "icon": "$(list-tree)"
+        }
+      ]
+    },
+    "views": {
+      "markdown-outline-container": [
+        {
+          "id": "markdownOutlineView",
+          "name": "Outline"
+        }
+      ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
